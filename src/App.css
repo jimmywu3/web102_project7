@@ -1,0 +1,14 @@
+.main {
+    display: flex;
+    height: 100vh;
+}
+
+.Sidebar {
+    width: 30%;
+    height: 100%;
+}
+
+.Homepage {
+    width: 100%;
+    height: 100%;
+}

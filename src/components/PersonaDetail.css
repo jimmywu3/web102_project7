@@ -1,0 +1,153 @@
+.detail-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-image: url(../assets/chii.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 100%;
+}
+
+.back-button {
+    align-self: flex-start;
+    margin-left: 20px;
+    padding: 8px 16px;
+    background-color: #ff6b9d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #ff5287;
+}
+
+.detail-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 900px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.detail-image-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.detail-image {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.detail-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.detail-name {
+    font-size: 32px;
+    color: #333;
+    margin: 0;
+    font-weight: bold;
+}
+
+.detail-attributes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.attribute {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: 4px solid #ff6b9d;
+}
+
+.attribute-label {
+    font-weight: 600;
+    color: #666;
+    font-size: 14px;
+}
+
+.attribute-value {
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.detail-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.edit-button {
+    flex: 1;
+    padding: 12px 24px;
+    background-color: #ff6b9d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+.edit-button:hover {
+    background-color: #ff5287;
+    transform: translateY(-2px);
+}
+
+.error {
+    color: #d32f2f;
+    text-align: center;
+    padding: 20px;
+}
+
+.back-link {
+    color: #ff6b9d;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .detail-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .detail-name {
+        font-size: 24px;
+    }
+
+    .back-button {
+        margin-left: 0;
+    }
+}
